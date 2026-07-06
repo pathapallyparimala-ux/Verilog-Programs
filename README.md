@@ -1,5 +1,4 @@
-# Verilog-Programs
-Verilog HDL programs for digital circuit design and VLSI learning.
+
 # Verilog-HDL
 
 A collection of Verilog HDL programs and digital design projects.
